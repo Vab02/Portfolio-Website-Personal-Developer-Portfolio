@@ -1,0 +1,25 @@
+# Production profile: strict HTTPS cookies, no automatic schema mutations, no debug logs.
+server:
+  servlet:
+    session:
+      cookie:
+        http-only: true
+        secure: true
+        same-site: ${COOKIE_SAMESITE:None}
+
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+
+app:
+  cookie:
+    secure: true
+    same-site: ${COOKIE_SAMESITE:None}
+
+logging:
+  level:
+    root: WARN
+    com.portfolio.privatespace: INFO
+    org.springframework.security: WARN

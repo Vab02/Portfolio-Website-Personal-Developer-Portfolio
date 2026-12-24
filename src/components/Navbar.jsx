@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { Github, Linkedin, Menu, X } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { Github, Linkedin, Lock, Menu, X } from 'lucide-react';
 import { NAV_LINKS, PROFILE } from '../data/portfolioData';
 
 export default function Navbar() {
@@ -132,6 +133,14 @@ export default function Navbar() {
             >
               <Linkedin className="h-4 w-4" />
             </a>
+            <Link
+              to="/private-login"
+              aria-label="Private Space"
+              title="Private Space"
+              className="flex h-8 w-8 items-center justify-center rounded-lg border border-white/[0.08] bg-white/[0.03] text-slate-500 transition-colors hover:border-violet-400/40 hover:bg-violet-500/10 hover:text-violet-300"
+            >
+              <Lock className="h-3.5 w-3.5" />
+            </Link>
             <a
               href="#contact"
               onClick={(e) => {
@@ -208,6 +217,15 @@ export default function Navbar() {
                   >
                     <Linkedin className="h-4 w-4" />
                   </a>
+                  <Link
+                    to="/private-login"
+                    onClick={() => setMobileMenuOpen(false)}
+                    aria-label="Private Space"
+                    title="Private Space"
+                    className="flex h-9 w-9 items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] text-slate-400 transition-colors hover:border-violet-400/40 hover:text-violet-300"
+                  >
+                    <Lock className="h-4 w-4" />
+                  </Link>
                 </div>
                 <a
                   href="#contact"

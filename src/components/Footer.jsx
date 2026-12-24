@@ -1,4 +1,5 @@
-import { Code2, Github, Linkedin, Mail } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { Code2, Github, Linkedin, Lock, Mail } from 'lucide-react';
 import { PROFILE } from '../data/portfolioData';
 
 export default function Footer() {
@@ -49,9 +50,19 @@ export default function Footer() {
           </a>
         </div>
 
-        <p className="text-xs text-slate-500">
-          &copy; {currentYear} {PROFILE.name}. All rights reserved.
-        </p>
+        <div className="flex flex-col items-center gap-1.5 sm:items-end">
+          <p className="text-xs text-slate-500">
+            &copy; {currentYear} {PROFILE.name}. All rights reserved.
+          </p>
+          <Link
+            to="/private-login"
+            aria-label="Private Space"
+            className="inline-flex items-center gap-1.5 font-mono text-[10px] text-slate-600 transition-colors hover:text-slate-300"
+          >
+            <Lock className="h-2.5 w-2.5" />
+            Private Space
+          </Link>
+        </div>
       </div>
     </footer>
   );

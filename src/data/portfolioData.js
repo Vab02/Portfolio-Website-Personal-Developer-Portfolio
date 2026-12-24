@@ -280,3 +280,134 @@ export const SERVICES = [
     accent: 'cyan',
   },
 ];
+
+export const INSPIRATION_QUOTES = [
+  {
+    id: 'zoro',
+    character: 'Roronoa Zoro',
+    anime: 'One Piece',
+    quote: 'There is nothing in this world that I cannot cut.',
+    quoteType: 'Paraphrased Translation',
+    sourceNote:
+      'Shortened popular translation of Zoro’s Dressrosa "Sanzen Sekai" speech ("Over the nine mountains and eight seas... there’s nothing I can’t cut!").',
+    themes: ['Discipline', 'Determination', 'Strength'],
+    image: '/images/inspiration/zoro.jpg',
+    imageAlt: 'Original anime-inspired silhouette artwork of a swordsman beneath a full moon surrounded by emerald wind',
+    featured: true,
+    accent: {
+      border: 'hover:border-emerald-400/45',
+      glow: 'from-emerald-500/20 via-teal-500/5 to-transparent',
+      badge: 'border-emerald-500/30 bg-emerald-500/10 text-emerald-300',
+      quoteIcon: 'text-emerald-400',
+      tag: 'border-emerald-500/20 bg-emerald-500/[0.08] text-emerald-200',
+    },
+  },
+  {
+    id: 'luffy',
+    character: 'Monkey D. Luffy',
+    anime: 'One Piece',
+    quote: "I'm gonna be King of the Pirates!",
+    quoteType: 'Official Translation',
+    sourceNote: 'Standard English dub/translation of Luffy’s signature declaration ("Kaizoku-ō ni ore wa naru!").',
+    themes: ['Ambition', 'Freedom', 'Dreams'],
+    image: '/images/inspiration/luffy.jpg',
+    imageAlt: 'Original anime-inspired silhouette artwork of an adventurer at a ship bow facing a golden sunset ocean',
+    featured: false,
+    accent: {
+      border: 'hover:border-amber-400/45',
+      glow: 'from-amber-500/20 via-rose-500/5 to-transparent',
+      badge: 'border-amber-500/30 bg-amber-500/10 text-amber-300',
+      quoteIcon: 'text-amber-400',
+      tag: 'border-amber-500/20 bg-amber-500/[0.08] text-amber-200',
+    },
+  },
+  {
+    id: 'naruto',
+    character: 'Naruto Uzumaki',
+    anime: 'Naruto',
+    quote: "I'm not gonna run away. I never go back on my word!",
+    quoteType: 'Translation Excerpt',
+    sourceNote: 'Excerpt from Naruto’s iconic vow: "...I never go back on my word! That’s my nindō, my ninja way!"',
+    themes: ['Perseverance', 'Never Giving Up'],
+    image: '/images/inspiration/naruto.jpg',
+    imageAlt: 'Original anime-inspired silhouette artwork of a determined shinobi overlooking a misty valley at dusk',
+    featured: false,
+    accent: {
+      border: 'hover:border-orange-400/45',
+      glow: 'from-orange-500/20 via-amber-500/5 to-transparent',
+      badge: 'border-orange-500/30 bg-orange-500/10 text-orange-300',
+      quoteIcon: 'text-orange-400',
+      tag: 'border-orange-500/20 bg-orange-500/[0.08] text-orange-200',
+    },
+  },
+  {
+    id: 'levi',
+    character: 'Levi Ackerman',
+    anime: 'Attack on Titan',
+    quote:
+      "The only thing we're allowed to do is believe that we won't regret the choice we made.",
+    quoteType: 'Paraphrased Translation',
+    sourceNote:
+      'Widely quoted paraphrase from Season 1, Ep. 19 (subtitle wording: "No one ever knows how it will turn out. So choose for yourself, whichever decision you’ll regret the least.").',
+    themes: ['Courage', 'Responsibility'],
+    image: '/images/inspiration/levi.jpg',
+    imageAlt: 'Original anime-inspired silhouette artwork of a scout captain on a misty forest branch under moonlight',
+    featured: false,
+    accent: {
+      border: 'hover:border-cyan-400/45',
+      glow: 'from-cyan-500/20 via-slate-500/5 to-transparent',
+      badge: 'border-cyan-500/30 bg-cyan-500/10 text-cyan-300',
+      quoteIcon: 'text-cyan-400',
+      tag: 'border-cyan-500/20 bg-cyan-500/[0.08] text-cyan-200',
+    },
+  },
+  {
+    id: 'itachi',
+    character: 'Itachi Uchiha',
+    anime: 'Naruto',
+    quote:
+      'Self-sacrifice... A nameless shinobi who protects peace within its shadow. That is a true shinobi.',
+    quoteType: 'English Translation',
+    sourceNote: 'Commonly cited English translation reflecting Itachi’s philosophy of quiet sacrifice and duty.',
+    themes: ['Sacrifice', 'Wisdom'],
+    image: '/images/inspiration/itachi.jpg',
+    imageAlt: 'Original anime-inspired silhouette artwork of a cloaked shinobi with crows under a crimson twilight moon',
+    featured: false,
+    accent: {
+      border: 'hover:border-rose-400/45',
+      glow: 'from-rose-500/20 via-violet-500/5 to-transparent',
+      badge: 'border-rose-500/30 bg-rose-500/10 text-rose-300',
+      quoteIcon: 'text-rose-400',
+      tag: 'border-rose-500/20 bg-rose-500/[0.08] text-rose-200',
+    },
+  },
+];
+
+export const MORE_INSPIRATION_QUOTES = [
+  {
+    id: 'itachi-perception',
+    character: 'Itachi Uchiha',
+    anime: 'Naruto',
+    quote:
+      "People live their lives bound by what they accept as correct and true. That's how they define 'reality.'",
+    quoteType: 'English Translation',
+    themes: ['Perspective', 'Understanding'],
+  },
+  {
+    id: 'levi-subtitle',
+    character: 'Levi Ackerman',
+    anime: 'Attack on Titan',
+    quote: 'No one knows what the outcome will be. So choose whatever you’ll regret the least.',
+    quoteType: 'Subtitle Translation',
+    themes: ['Judgment', 'Resolve'],
+  },
+  {
+    id: 'zoro-full',
+    character: 'Roronoa Zoro',
+    anime: 'One Piece',
+    quote:
+      'The nine mountains and eight seas constitute one world! A thousand of them form a small chiliocosm!',
+    quoteType: 'Translation Excerpt',
+    themes: ['Focus', 'Mastery'],
+  },
+];

@@ -1,0 +1,23 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:private_space_test;MODE=MySQL;DB_CLOSE_DELAY=-1
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+
+app:
+  admin:
+    username: testowner
+    initial-password: StrongTestPassword!123
+  rate-limit:
+    max-attempts: 5
+    window-minutes: 15
+  storage:
+    upload-dir: ./target/test-uploads
+  cookie:
+    secure: false
+    same-site: Lax
+  session-timeout-seconds: 1800

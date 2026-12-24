@@ -1,0 +1,20 @@
+{
+  "rewrites": [
+    { "source": "/private-login", "destination": "/index.html" },
+    { "source": "/private/(.*)", "destination": "/index.html" }
+  ],
+  "headers": [
+    {
+      "source": "/private-login",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive" }
+      ]
+    },
+    {
+      "source": "/private/(.*)",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive" }
+      ]
+    }
+  ]
+}

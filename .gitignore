@@ -22,3 +22,13 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Private Space backend secrets, builds, and private uploads
+backend/.env
+backend/target/
+backend/uploads/
+backend/backups/
+.env
+.env.*
+!.env.example
+!backend/.env.example

@@ -9,6 +9,7 @@ import Projects from './components/Projects';
 import LeetCode from './components/LeetCode';
 import Education from './components/Education';
 import Services from './components/Services';
+import Inspiration from './components/Inspiration';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import BackToTop from './components/BackToTop';
@@ -43,6 +44,8 @@ export default function App() {
           <Education />
           <SectionDivider />
           <Services />
+          <SectionDivider />
+          <Inspiration />
           <SectionDivider />
           <Contact />
         </main>
