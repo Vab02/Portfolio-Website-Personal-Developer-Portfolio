@@ -1,5 +1,5 @@
 server:
-  port: ${SERVER_PORT:5001}
+  port: ${PORT:${SERVER_PORT:5001}}
   error:
     include-message: never
     include-stacktrace: never
