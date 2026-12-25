@@ -1,9 +1,20 @@
 {
   "rewrites": [
+    {
+      "source": "/api/private/:path*",
+      "destination": "https://portfolio-website-personal-developer-portfolio-production.up.railway.app/api/private/:path*"
+    },
     { "source": "/private-login", "destination": "/index.html" },
     { "source": "/private/(.*)", "destination": "/index.html" }
   ],
   "headers": [
+    {
+      "source": "/api/private/(.*)",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive" },
+        { "key": "Cache-Control", "value": "no-store, no-cache, must-revalidate, private" }
+      ]
+    },
     {
       "source": "/private-login",
       "headers": [
